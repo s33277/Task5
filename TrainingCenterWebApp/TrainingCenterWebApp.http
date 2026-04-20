@@ -1,6 +1,0 @@
-@TrainingCenterWebApp_HostAddress = http://localhost:5174
-
-GET {{TrainingCenterWebApp_HostAddress}}/api/rooms
-Accept: application/json
-
-###
