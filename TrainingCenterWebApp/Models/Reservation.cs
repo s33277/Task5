@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using TrainingCenterWebApp.Validators;
 
 namespace TrainingCenterWebApp.Models;
 
@@ -15,9 +16,10 @@ public class Reservation
     
     public DateOnly Date { get; set; }
     
-    public DateTime StartTime { get; set; }
+    public TimeOnly StartTime { get; set; }
     
-    public DateTime EndTime { get; set; }
+    [TimeOrder]
+    public TimeOnly EndTime { get; set; }
     
     public string Status { get; set; }
 }
